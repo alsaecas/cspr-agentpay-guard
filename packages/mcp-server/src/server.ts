@@ -160,9 +160,9 @@ export function createAgentPayMcpServer(config?: McpServerConfig) {
     {
       title: "Setup Legacy Deterministic Demo State",
       description:
-        "Initialize or reset the paid API demo state (merchant + policy). Call this before using other tools.",
+        "Initialize or reset the legacy paid API demo state (merchant + policy). Requires explicit reset: true; other values do not reset state.",
       inputSchema: {
-        reset: z.boolean().default(true).describe("Reset demo state (always resets for now)."),
+        reset: z.literal(true).describe("Explicitly confirm resetting the legacy demo state."),
       },
     },
     async () => {

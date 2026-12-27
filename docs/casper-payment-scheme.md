@@ -4,7 +4,7 @@ Status: implementation contract for the first guarded Testnet path.
 
 ## Decision
 
-AgentPay Guard uses `casper-js-sdk` **5.0.12**, pinned in the Casper adapter package. It is the official TypeScript SDK, supports this TypeScript/ESM monorepo, and exposes `NativeTransferBuilder`, `Transaction`, `RpcClient`, and the Casper 2.0 RPC response types used here.
+AgentPay Guard uses `casper-js-sdk` **5.4.1**, pinned in the Casper adapter package. It is the official TypeScript SDK, supports this TypeScript/ESM monorepo, and exposes `NativeTransferBuilder`, `Transaction`, `RpcClient`, and the Casper 2.0 RPC response types used here.
 
 The payment is a native CSPR transfer, not CEP-18. Amounts are positive base-10 integer **motes** (1 CSPR = 1,000,000,000 motes). The transaction is Casper 2.0 **TransactionV1**, built with `NativeTransferBuilder.build()`; legacy Deploy is not used by this path.
 
