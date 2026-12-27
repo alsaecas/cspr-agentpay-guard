@@ -25,7 +25,7 @@ All four judge tools are deterministic and no-spend. They never call a signer or
 
 ## Legacy deterministic demo tools
 
-The server retains `agentpay_status`, `setup_demo`, `call_paid_resource`, `authorize_requirement`, `settle_payment`, and `get_audit_timeline` for backward compatibility with the older local mock lifecycle. Their MCP titles and descriptions explicitly label that boundary.
+The server retains `agentpay_status`, `setup_demo`, `call_paid_resource`, `authorize_requirement`, `settle_payment`, and `get_audit_timeline` for backward compatibility with the older local mock lifecycle. Their MCP titles and descriptions explicitly label that boundary. `setup_demo` requires explicit `{"reset": true}`; omitted arguments, `false`, or other values are rejected before contacting the demo API.
 
 That legacy lifecycle may use `X-AgentPay-Receipt` and mock receipt states internally. The current real guarded x402 path instead uses official v2 `PAYMENT-REQUIRED`, `PAYMENT-SIGNATURE`, and `PAYMENT-RESPONSE` transport headers with a project-specific native-CSPR payload.
 

@@ -10,4 +10,6 @@ allowBuilds:
   sharp: true
 
 overrides:
-  hono: 4.12.25
+  hono: 4.13.26
+  vite: 8.1.7
+  esbuild: 0.28.2

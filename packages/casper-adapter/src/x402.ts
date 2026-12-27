@@ -195,7 +195,7 @@ export class RealX402SettlementAdapter implements X402SettlementAdapter {
     }
     if (!this.config.signer) {
       throw new Error(
-        "X402_CASPER_SIGNER_UNAVAILABLE: @x402/core 2.18.0 has no official Casper scheme signer; inject a verified Casper signer implementation.",
+        "X402_CASPER_SIGNER_UNAVAILABLE: no verified Casper signer implementation is configured; inject one explicitly.",
       );
     }
 
